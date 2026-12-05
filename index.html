@@ -3,164 +3,474 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nova - Gizlilik ve KVKK</title>
+    <title>Nova — Bağlantıda Kalmanın En Tatlı ve Mavi Yolu ✨💙</title>
     <style>
+        :root {
+            --bg-dark: #0B141A;
+            --bg-card: #111B21;
+            --bg-soft: #18252E;
+            --accent-blue: #53BDEB;
+            --accent-green: #25D366;
+            --accent-warn: #FFB74D;
+            --text-main: #E9EDEF;
+            --text-muted: #9AAAB4;
+            --border-subtle: rgba(83, 189, 235, 0.18);
+        }
+
+        * {
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: #0B141A;
-            color: #E9EDEF;
+            background-color: var(--bg-dark);
+            color: var(--text-main);
             line-height: 1.7;
-            padding: 20px;
-            max-width: 800px;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 920px;
             margin: 0 auto;
+            padding: 20px;
         }
-        h1 {
-            color: #53BDEB;
+
+        /* Üst Gezinme Çubuğu */
+        .nav-bar {
+            position: sticky;
+            top: 12px;
+            z-index: 50;
+            background: rgba(17, 27, 33, 0.92);
+            backdrop-filter: blur(10px);
+            border: 1px solid var(--border-subtle);
+            border-radius: 16px;
+            padding: 12px 18px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 28px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+        }
+
+        .brand {
+            font-weight: 800;
+            font-size: 1.25em;
+            color: var(--accent-blue);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .nav-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+            font-size: 0.92em;
+        }
+
+        .nav-links a {
+            color: var(--text-main);
+            text-decoration: none;
+            padding: 6px 10px;
+            border-radius: 10px;
+            transition: background 0.2s, color 0.2s;
+        }
+
+        .nav-links a:hover {
+            background: rgba(83, 189, 235, 0.14);
+            color: var(--accent-blue);
+        }
+
+        /* Hero / Ana Vitrin */
+        .hero {
+            background: linear-gradient(145deg, #111B21 0%, #142633 100%);
+            border: 1px solid rgba(83, 189, 235, 0.28);
+            border-radius: 22px;
+            padding: 36px 26px;
             text-align: center;
-            font-size: 2.2em;
-            margin-bottom: 10px;
-            text-shadow: 0 2px 15px rgba(83, 189, 235, 0.4);
+            margin-bottom: 26px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
         }
+
+        .badge {
+            display: inline-block;
+            background: rgba(83, 189, 235, 0.15);
+            color: var(--accent-blue);
+            border: 1px solid rgba(83, 189, 235, 0.35);
+            padding: 6px 14px;
+            border-radius: 999px;
+            font-size: 0.85em;
+            font-weight: 600;
+            margin-bottom: 14px;
+        }
+
+        h1 {
+            color: var(--accent-blue);
+            font-size: 2.3em;
+            margin: 6px 0 12px;
+            text-shadow: 0 2px 18px rgba(83, 189, 235, 0.35);
+        }
+
+        .hero-desc {
+            max-width: 680px;
+            margin: 0 auto 22px;
+            color: var(--text-main);
+            font-size: 1.05em;
+        }
+
+        .cta-group {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 12px;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 11px 18px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.95em;
+            transition: transform 0.15s ease, opacity 0.2s ease;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+        }
+
+        .btn-primary {
+            background: var(--accent-blue);
+            color: #071016;
+        }
+
+        .btn-secondary {
+            background: var(--bg-soft);
+            color: var(--text-main);
+            border: 1px solid var(--border-subtle);
+        }
+
         .subtitle {
             text-align: center;
-            color: #8696A0;
+            color: var(--text-muted);
             font-size: 0.9em;
-            margin-bottom: 30px;
+            margin: 14px 0 28px;
         }
+
+        /* Kartlar ve Grid Yapısı */
+        .grid-2 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 18px;
+            margin-bottom: 22px;
+        }
+
         .card {
-            background-color: #111B21;
-            border-radius: 16px;
-            padding: 22px;
-            margin-bottom: 20px;
-            border: 1px solid rgba(83, 189, 235, 0.15);
-            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+            background-color: var(--bg-card);
+            border-radius: 18px;
+            padding: 24px;
+            margin-bottom: 22px;
+            border: 1px solid var(--border-subtle);
+            box-shadow: 0 6px 22px rgba(0, 0, 0, 0.28);
         }
+
+        .mini-card {
+            background-color: var(--bg-soft);
+            border-radius: 14px;
+            padding: 18px;
+            border: 1px solid rgba(83, 189, 235, 0.14);
+        }
+
+        .mini-card h3 {
+            margin: 0 0 8px;
+            color: var(--accent-blue);
+            font-size: 1.08em;
+        }
+
+        .mini-card p {
+            margin: 0;
+            font-size: 0.94em;
+            color: var(--text-main);
+        }
+
         h2 {
-            color: #53BDEB;
-            font-size: 1.3em;
+            color: var(--accent-blue);
+            font-size: 1.35em;
             margin-top: 0;
+            margin-bottom: 14px;
             display: flex;
             align-items: center;
             gap: 10px;
         }
-        p { margin-bottom: 15px; color: #D1D7DB; }
-        .highlight { color: #25D366; font-weight: bold; }
-        .warning {
-            color: #FFB74D;
-            font-weight: bold;
-            background-color: rgba(255, 183, 77, 0.1);
-            padding: 10px;
-            border-radius: 8px;
-            border-left: 4px solid #FFB74D;
+
+        p {
+            margin-bottom: 14px;
+            color: var(--text-main);
         }
-        ul { padding-left: 20px; color: #D1D7DB; }
-        li { margin-bottom: 10px; }
+
+        .highlight {
+            color: var(--accent-green);
+            font-weight: bold;
+        }
+
+        .warning {
+            color: var(--accent-warn);
+            background-color: rgba(255, 183, 77, 0.1);
+            padding: 14px 16px;
+            border-radius: 12px;
+            border-left: 4px solid var(--accent-warn);
+            margin-top: 14px;
+        }
+
+        ul {
+            padding-left: 20px;
+            color: var(--text-main);
+            margin-top: 6px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
         .separator {
             border: 0;
             height: 2px;
-            background: linear-gradient(to right, transparent, #53BDEB, transparent);
-            margin: 30px 0;
+            background: linear-gradient(to right, transparent, var(--accent-blue), transparent);
+            margin: 34px 0;
         }
+
         .checkbox-area {
-            background-color: #0B141A;
+            background-color: var(--bg-dark);
             padding: 15px;
             border-radius: 12px;
-            border: 1px solid #53BDEB;
-            margin-top: 20px;
+            border: 1px solid var(--accent-blue);
+            margin-top: 18px;
             display: flex;
             align-items: center;
-            gap: 10px;
+            gap: 12px;
         }
+
         .checkbox-area input {
             width: 20px;
             height: 20px;
-            accent-color: #53BDEB;
+            accent-color: var(--accent-blue);
+            flex-shrink: 0;
         }
+
+        .status-pill {
+            display: inline-block;
+            margin-top: 10px;
+            font-size: 0.85em;
+            color: var(--accent-green);
+            font-weight: 600;
+        }
+
+        a.inline-link {
+            color: var(--accent-blue);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        a.inline-link:hover {
+            text-decoration: underline;
+        }
+
         .footer {
             text-align: center;
             margin-top: 40px;
-            padding-top: 20px;
-            border-top: 1px solid rgba(83, 189, 235, 0.3);
-            color: #8696A0;
+            padding: 24px 12px 10px;
+            border-top: 1px solid rgba(83, 189, 235, 0.25);
+            color: var(--text-muted);
             font-size: 0.9em;
         }
-        .footer a { color: #53BDEB; text-decoration: none; font-weight: bold; }
-        .emoji { font-size: 1.2em; }
+
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 1.8em;
+            }
+            .hero {
+                padding: 26px 18px;
+            }
+        }
     </style>
 </head>
 <body>
+    <div class="container">
+        <!-- Üst Menü -->
+        <nav class="nav-bar" aria-label="Sayfa menüsü">
+            <a href="#ust" class="brand">✨ Nova</a>
+            <div class="nav-links">
+                <a href="#ozellikler">🚀 Özellikler</a>
+                <a href="#kvkk">📋 KVKK</a>
+                <a href="#acik-riza">✅ Açık Rıza</a>
+                <a href="#guvenlik">🔐 Güvenlik</a>
+                <a href="#silme">🗑️ Hesap Silme</a>
+                <a href="#iletisim">📬 İletişim</a>
+            </div>
+        </nav>
 
-    <h1>Nova Gizlilik ve KVKK</h1>
-    <p class="subtitle">Son Güncelleme: 6 Kasım 2026</p>
+        <!-- Ana Vitrin -->
+        <header id="ust" class="hero">
+            <div class="badge">💙 Yeni Nesil İletişim Deneyimi • Web & Mobil</div>
+            <h1>Nova — Her An Yanında, Daha Mavi ve Daha Tatlı ✨</h1>
+            <p class="hero-desc">
+                Nova; mesajlaşma, sesli/görüntülü görüşme ve kısa içerik dünyasını tek çatı altında buluşturan,
+                sade ve keyifli bir iletişim platformudur. <span class="highlight">Tek farkı daha mavi, daha akıcı ve daha tatlı olması!</span> 💙🚀
+            </p>
+            <div class="cta-group">
+                <a href="#ozellikler" class="btn btn-primary">🌟 Özellikleri Keşfet</a>
+                <a href="#kvkk" class="btn btn-secondary">🛡️ Gizlilik & KVKK</a>
+                <a href="#iletisim" class="btn btn-secondary">📬 Bize Ulaş</a>
+            </div>
+        </header>
 
-    <div class="card">
-        <h2><span class="emoji">👋</span> Merhaba, Nova'ya Hoş Geldin!</h2>
-        <p>Nova; WhatsApp, Instagram, Facebook ve YouTube'dan ilham alan, ancak <span class="highlight">tek farkı daha mavi ve daha tatlı</span> olan yeni nesil bir mesajlaşma, arama ve içerik paylaşım uygulamasıdır. Bu sayfa, senin verilerini nasıl koruduğumuzu şeffaf bir şekilde anlatmak için burada. 💙</p>
+        <p class="subtitle">Son Güncelleme: 5 Aralık 2026 • Resmi Bilgilendirme ve Gizlilik Merkezi 📅✨</p>
+
+        <!-- Hoş Geldin Kartı -->
+        <section class="card">
+            <h2><span>👋</span> Merhaba, Nova'ya Hoş Geldin!</h2>
+            <p>
+                Nova; modern mesajlaşma, sesli ve görüntülü arama (WebRTC) ile eğlenceli kısa içerik akışını
+                bir araya getiren, kullanıcı dostu bir iletişim uygulamasıdır. Hem sohbet ederken hem de yeni
+                özellikleri keşfederken kendine rahat, sıcak ve güvenilir bir alan bulman için tasarlandı. 💬🌸
+            </p>
+        </section>
+
+        <!-- Özellikler Bölümü -->
+        <section id="ozellikler" class="card">
+            <h2><span>🚀</span> Nova'da Neler Var? (Temel Özellikler)</h2>
+            <p>İletişimi günlük rutinden çıkarıp daha keyifli hale getiren ana deneyimlerimiz:</p>
+            <div class="grid-2">
+                <div class="mini-card">
+                    <h3>💬 Hızlı ve Akıcı Mesajlaşma</h3>
+                    <p>Sohbetlerini düzenli tutan, hızlı yanıt veren ve günlük konuşmaları keyifli hale getiren mesajlaşma altyapısı. ⚡📩</p>
+                </div>
+                <div class="mini-card">
+                    <h3>🎙️📹 Sesli ve Görüntülü İletişim</h3>
+                    <p>WebRTC tabanlı görüşme deneyimiyle sevdiklerinle sesli ya da görüntülü olarak kolayca bağlan. 🌐🤝</p>
+                </div>
+                <div class="mini-card">
+                    <h3>🎬✨ Kısa İçerik & Keşfet</h3>
+                    <p>Uygulama içinde vakit geçirmeyi renklendiren, dinamik ve akıcı kısa içerik deneyimi. 🌟📱</p>
+                </div>
+                <div class="mini-card">
+                    <h3>🔑🚀 Kolay ve Esnek Giriş</h3>
+                    <p>Anonim giriş, Google, Facebook, X (Twitter) ve GitHub seçenekleriyle hızlı başlangıç; e-posta eşleşmesinde otomatik hesap bağlantısı. 🛡️🔗</p>
+                </div>
+            </div>
+        </section>
+
+        <hr class="separator">
+
+        <!-- KVKK Aydınlatma Metni -->
+        <section id="kvkk" class="card">
+            <h2><span>📋</span> KVKK Aydınlatma Metni</h2>
+            <p><strong>Veri Sorumlusu:</strong> Nova (Murat Alp Yıldırım)</p>
+            <p>6698 sayılı Kişisel Verilerin Korunması Kanunu ("KVKK") uyarınca, kişisel verileriniz aşağıda açıklanan kapsamda işlenmektedir:</p>
+            <ul>
+                <li><strong>İşlenen Veriler:</strong> Ad, e-posta, doğum tarihi, profil resmi, sohbet içerikleri, medya dosyaları ve kullanım verileri.</li>
+                <li><strong>İşleme Amaçları:</strong> Hesap oluşturma, kimlik doğrulama, mesajlaşma hizmeti sunma, uygulama güvenliği ve performans iyileştirme.</li>
+                <li><strong>Hukuki Sebepler:</strong> Sözleşmenin kurulması ve ifası, hukuki yükümlülüklerin yerine getirilmesi ve meşru menfaatlerimiz.</li>
+                <li><strong>Aktarım:</strong> Verileriniz, altyapı hizmeti için <strong>Google Firebase (yurt dışı sunucular)</strong> üzerinde saklanmaktadır. Yasal zorunluluklar dışında üçüncü taraflarla paylaşılmaz.</li>
+                <li><strong>Saklama Süresi:</strong> Hesabınız aktif olduğu sürece saklanır. Hesap silme talebinizde en geç <strong>30 gün içinde</strong> kalıcı olarak silinir.</li>
+            </ul>
+            <p>
+                <strong>Haklarınız:</strong> KVKK'nın 11. maddesi kapsamındaki haklarınızı kullanmak için
+                <a href="mailto:muratalp200812@gmail.com" class="inline-link">muratalp200812@gmail.com</a> adresine başvurabilirsiniz. ✉️
+            </p>
+            <div class="checkbox-area">
+                <input type="checkbox" id="aydinlatmaOnay" disabled checked>
+                <label for="aydinlatmaOnay">
+                    <strong>Okudum ve anladım.</strong> (Bu bir onay değil, bilgilendirme geri bildirimidir.) 💙
+                </label>
+            </div>
+        </section>
+
+        <!-- Açık Rıza Metni -->
+        <section id="acik-riza" class="card">
+            <h2><span>✅</span> Açık Rıza Metni (Gerekli Durumlar İçin)</h2>
+            <p>Aşağıdaki veri işleme faaliyetleri için <strong>açık rızanıza</strong> ihtiyaç duyulmaktadır:</p>
+            <ul>
+                <li><strong>Pazarlama İletişimi:</strong> Kampanya ve yeniliklerden haberdar olmak için e-posta/bildirim almak. 📣💌</li>
+                <li><strong>Konum Verisi:</strong> Yakındaki kişileri bulmak için konumunuzun işlenmesi. 📍🧭</li>
+            </ul>
+            <p>
+                <em>Not: Bu faaliyetler için rıza vermek zorunlu değildir; rıza vermemeniz durumunda ilgili özellikler çalışmayacaktır.</em>
+            </p>
+            <div class="checkbox-area">
+                <input type="checkbox" id="acikRizaOnay">
+                <div>
+                    <label for="acikRizaOnay">
+                        <strong>Yukarıdaki amaçlar için açık rıza veriyorum.</strong> (İsteğe bağlıdır, dilediğiniz zaman geri çekebilirsiniz.) ✨
+                    </label>
+                    <div id="rizaDurum" class="status-pill" aria-live="polite">Durum: İsteğe bağlı (henüz işaretlenmedi)</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Güvenlik ve Giriş Yöntemleri -->
+        <section id="guvenlik" class="card">
+            <h2><span>🔐</span> Güvenlik ve Giriş Yöntemleri</h2>
+            <p>
+                Nova'ya <strong>anonim giriş</strong>, <strong>Google</strong>, <strong>Facebook</strong>,
+                <strong>X (Twitter)</strong> ve <strong>GitHub</strong> ile giriş yapabilirsiniz. E-posta eşleşmesi
+                durumunda hesaplarınız otomatik olarak bağlanır. 🤝✨
+            </p>
+            <div class="warning">
+                ⚠️ <strong>Önemli Güvenlik Uyarısı:</strong> Nova'da şu an için <strong>uçtan uca şifreleme bulunmamaktadır</strong>.
+                Mesajlarınız Google Firebase'in güvenli sunucularında saklanır, ancak üçüncü taraflarca erişilebilme ihtimali vardır.
+                Gelecek güncellemelerde bu özelliği eklemek için çalışıyoruz. 🔒🛠️
+            </div>
+        </section>
+
+        <!-- Hesap Silme -->
+        <section id="silme" class="card">
+            <h2><span>🗑️</span> Hesap ve Veri Silme</h2>
+            <p>
+                Hesabınızı silmek için uygulama içinden veya
+                <a href="mailto:muratalp200812@gmail.com?subject=Hesab%C4%B1m%C4%B1%20Sil" class="inline-link">muratalp200812@gmail.com</a>
+                adresine <strong>"Hesabımı Sil"</strong> konulu e-posta göndererek talepte bulunabilirsiniz. Talebiniz üzerine
+                tüm verileriniz (mesajlar, medya, profil) en geç <strong>30 gün içinde</strong> kalıcı olarak silinir. 🧹💙
+            </p>
+        </section>
+
+        <!-- İletişim -->
+        <section id="iletisim" class="card">
+            <h2><span>📬</span> Bize Ulaş!</h2>
+            <p><strong>E-posta:</strong> <a href="mailto:muratalp200812@gmail.com" class="inline-link">muratalp200812@gmail.com</a></p>
+            <p><strong>Telefon:</strong> +90 530 971 48 14</p>
+            <p>Nova'yı tercih ettiğin ve bizimle büyüdüğün için çok teşekkürler! 💙🌟</p>
+        </section>
+
+        <!-- Alt Bilgi -->
+        <footer class="footer">
+            <p>© 2026 Nova — Tüm Hakları Saklıdır. 💙</p>
+            <p>Bu sayfa, Google Play, Google Cloud ve 6698 sayılı KVKK gereksinimlerine uygun olarak hazırlanmıştır.</p>
+        </footer>
     </div>
 
-    <!-- KVKK AYDINLATMA METNİ -->
-    <div class="card">
-        <h2><span class="emoji">📋</span> KVKK Aydınlatma Metni</h2>
-        <p><strong>Veri Sorumlusu:</strong> Nova (Murat Alp Yıldırım)</p>
-        <p>6698 sayılı Kişisel Verilerin Korunması Kanunu ("KVKK") uyarınca, kişisel verileriniz aşağıda açıklanan kapsamda işlenmektedir:</p>
-        <ul>
-            <li><strong>İşlenen Veriler:</strong> Ad, e-posta, doğum tarihi, profil resmi, sohbet içerikleri, medya dosyaları ve kullanım verileri.</li>
-            <li><strong>İşleme Amaçları:</strong> Hesap oluşturma, kimlik doğrulama, mesajlaşma hizmeti sunma, uygulama güvenliği ve performans iyileştirme.</li>
-            <li><strong>Hukuki Sebepler:</strong> Sözleşmenin kurulması ve ifası, hukuki yükümlülüklerin yerine getirilmesi ve meşru menfaatlerimiz.</li>
-            <li><strong>Aktarım:</strong> Verileriniz, altyapı hizmeti için <strong>Google Firebase (yurt dışı sunucular)</strong> üzerinde saklanmaktadır. Yasal zorunluluklar dışında üçüncü taraflarla paylaşılmaz.</li>
-            <li><strong>Saklama Süresi:</strong> Hesabınız aktif olduğu sürece saklanır. Hesap silme talebinizde en geç <strong>30 gün içinde</strong> kalıcı olarak silinir.</li>
-        </ul>
-        <p><strong>Haklarınız:</strong> KVKK'nın 11. maddesi kapsamındaki haklarınızı kullanmak için <a href="mailto:muratalp200812@gmail.com" style="color: #53BDEB;">muratalp200812@gmail.com</a> adresine başvurabilirsiniz.</p>
-        <div class="checkbox-area">
-            <input type="checkbox" id="aydinlatmaOnay" disabled checked>
-            <label for="aydinlatmaOnay"><strong>Okudum ve anladım.</strong> (Bu bir onay değil, bilgilendirme geri bildirimidir.)</label>
-        </div>
-    </div>
+    <script>
+        const rizaCheckbox = document.getElementById('acikRizaOnay');
+        const rizaDurum = document.getElementById('rizaDurum');
 
-    <hr class="separator">
-
-    <!-- AÇIK RIZA METNİ (Sadece gerekliyse gösterilir) -->
-    <div class="card">
-        <h2><span class="emoji">✅</span> Açık Rıza Metni (Gerekli Durumlar İçin)</h2>
-        <p>Aşağıdaki veri işleme faaliyetleri için <strong>açık rızanıza</strong> ihtiyaç duyulmaktadır:</p>
-        <ul>
-            <li><strong>Pazarlama İletişimi:</strong> Kampanya ve yeniliklerden haberdar olmak için e-posta/bildirim almak.</li>
-            <li><strong>Konum Verisi:</strong> Yakındaki kişileri bulmak için konumunuzun işlenmesi.</li>
-        </ul>
-        <p><em>Not: Bu faaliyetler için rıza vermek zorunlu değildir; rıza vermemeniz durumunda ilgili özellikler çalışmayacaktır.</em></p>
-        <div class="checkbox-area">
-            <input type="checkbox" id="acikRizaOnay">
-            <label for="acikRizaOnay"><strong>Yukarıdaki amaçlar için açık rıza veriyorum.</strong> (İsteğe bağlıdır, dilediğiniz zaman geri çekebilirsiniz.)</label>
-        </div>
-    </div>
-
-    <!-- GÜVENLİK UYARISI -->
-    <div class="card">
-        <h2><span class="emoji">🔐</span> Güvenlik ve Giriş Yöntemleri</h2>
-        <p>Nova'ya <strong>anonim giriş</strong>, <strong>Google</strong>, <strong>Facebook</strong>, <strong>X (Twitter)</strong> ve <strong>GitHub</strong> ile giriş yapabilirsiniz. E-posta eşleşmesi durumunda hesaplarınız otomatik olarak bağlanır. 🤝</p>
-        <div class="warning">
-            ⚠️ <strong>Önemli Güvenlik Uyarısı:</strong> Nova'da şu an için <strong>uçtan uca şifreleme bulunmamaktadır</strong>. Mesajlarınız Google Firebase'in güvenli sunucularında saklanır, ancak üçüncü taraflarca erişilebilme ihtimali vardır. Gelecek güncellemelerde bu özelliği eklemek için çalışıyoruz.
-        </div>
-    </div>
-
-    <!-- HESAP SİLME -->
-    <div class="card">
-        <h2><span class="emoji">🗑️</span> Hesap Silme</h2>
-        <p>Hesabınızı silmek için uygulama içinden veya <a href="mailto:muratalp200812@gmail.com" style="color: #53BDEB;">muratalp200812@gmail.com</a> adresine "Hesabımı Sil" konulu e-posta göndererek talepte bulunabilirsiniz. Talebiniz üzerine tüm verileriniz (mesajlar, medya, profil) en geç <strong>30 gün içinde</strong> kalıcı olarak silinir.</p>
-    </div>
-
-    <!-- İLETİŞİM -->
-    <div class="card">
-        <h2><span class="emoji">📬</span> Bize Ulaş!</h2>
-        <p><strong>E-posta:</strong> <a href="mailto:muratalp200812@gmail.com" style="color: #53BDEB;">muratalp200812@gmail.com</a></p>
-        <p><strong>Telefon:</strong> +90 530 971 48 14</p>
-        <p>Nova'yı tercih ettiğin için teşekkürler! <span class="emoji">💙</span></p>
-    </div>
-
-    <div class="footer">
-        <p>© 2026 Nova - Tüm Hakları Saklıdır.</p>
-        <p>Bu sayfa, Google Play, Google Cloud ve 6698 sayılı KVKK gereksinimlerine uygun olarak hazırlanmıştır.</p>
-    </div>
-
+        if (rizaCheckbox && rizaDurum) {
+            rizaCheckbox.addEventListener('change', () => {
+                if (rizaCheckbox.checked) {
+                    rizaDurum.textContent = 'Durum: Açık rıza seçildi (isteğe bağlı tercih) ✅';
+                    rizaDurum.style.color = '#25D366';
+                } else {
+                    rizaDurum.textContent = 'Durum: İsteğe bağlı (henüz işaretlenmedi) 💙';
+                    rizaDurum.style.color = '#53BDEB';
+                }
+            });
+        }
+    </script>
 </body>
 </html>
