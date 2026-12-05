@@ -33,7 +33,7 @@
         }
 
         .container {
-            max-width: 960px;
+            max-width: 980px;
             margin: 0 auto;
             padding: 20px;
         }
@@ -110,7 +110,7 @@
         }
 
         .hero-desc {
-            max-width: 720px;
+            max-width: 740px;
             margin: 0 auto 22px;
             font-size: 1.04em;
         }
@@ -175,7 +175,7 @@
         }
 
         .grid-3 {
-            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
         }
 
         .mini-card {
@@ -261,7 +261,19 @@
             margin: 32px 0;
         }
 
-        /* SSS Akordeon */
+        /* SSS Akordeon & Arama */
+        .search-input {
+            width: 100%;
+            background: var(--bg-dark);
+            color: var(--text-main);
+            border: 1px solid rgba(83, 189, 235, 0.35);
+            border-radius: 12px;
+            padding: 11px 14px;
+            font-family: inherit;
+            font-size: 0.95em;
+            margin-bottom: 14px;
+        }
+
         details.faq-item {
             background: var(--bg-soft);
             border: 1px solid rgba(83, 189, 235, 0.18);
@@ -287,7 +299,6 @@
             font-size: 0.96em;
         }
 
-        /* Sürüm Notları */
         .version-badge {
             display: inline-block;
             background: rgba(83, 189, 235, 0.16);
@@ -299,7 +310,7 @@
             margin-right: 8px;
         }
 
-        /* Şablon Çipleri ve Form */
+        /* Şablon Çipleri, Form & Canlı Baloncuğu */
         .chip-row {
             display: flex;
             flex-wrap: wrap;
@@ -336,7 +347,43 @@
             width: 100%;
             min-height: 110px;
             resize: vertical;
+            margin-bottom: 10px;
+        }
+
+        .meta-bar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 8px;
+            font-size: 0.85em;
+            color: var(--text-muted);
             margin-bottom: 12px;
+        }
+
+        .chat-preview-wrap {
+            background: linear-gradient(135deg, rgba(83, 189, 235, 0.12), rgba(37, 211, 102, 0.12));
+            border: 1px solid rgba(37, 211, 102, 0.35);
+            border-radius: 16px;
+            padding: 14px 16px;
+            margin-bottom: 14px;
+        }
+
+        .chat-preview-label {
+            font-size: 0.82em;
+            color: var(--accent-blue);
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+
+        .chat-bubble {
+            background: #143629;
+            border: 1px solid rgba(37, 211, 102, 0.45);
+            color: #F0FFF6;
+            border-radius: 14px 14px 4px 14px;
+            padding: 12px 14px;
+            white-space: pre-wrap;
+            word-break: break-word;
+            font-size: 0.95em;
         }
 
         .action-row {
@@ -378,6 +425,24 @@
             font-weight: 600;
         }
 
+        /* Yukarı Çık Butonu */
+        .top-btn {
+            position: fixed;
+            right: 20px;
+            bottom: 20px;
+            z-index: 45;
+            background: var(--accent-blue);
+            color: #071016;
+            border: none;
+            border-radius: 999px;
+            padding: 11px 15px;
+            font-weight: 800;
+            font-size: 0.9em;
+            cursor: pointer;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.45);
+            display: none;
+        }
+
         .footer {
             text-align: center;
             margin-top: 36px;
@@ -390,7 +455,7 @@
 </head>
 <body>
     <div class="container">
-        <!-- Üst Gezinme Çubuğu -->
+        <!-- Üst Menü -->
         <nav class="nav-bar" aria-label="Ana gezinme menüsü">
             <a href="#ust" class="brand">✨ Nova</a>
             <div class="nav-links">
@@ -409,7 +474,7 @@
             <div class="badge">💙 Yeni Nesil İletişim • Android 10+ Akıcılık &lt;1 GB Hafiflik Hedefi</div>
             <h1>Nova — Bağlantıda Kalmanın En Tatlı ve Mavi Yolu ✨</h1>
             <p class="hero-desc">
-                Nova; mesajlaşma, sesli/görüntülü iletişim ve kısa içerik deneyimini tek çatı altında toplayan,
+                Nova; mesajlaşma, sesli/görüntülü iletişim ve kısa içerik deneyimini tek çatı altında buluşturan,
                 düşük RAM/depolama tüketimi ve hızlı tepki süresi hedefleyen yeni nesil iletişim platformudur.
                 <span class="highlight">Tek farkı daha mavi, daha hafif ve daha tatlı olması!</span> 💙🚀
             </p>
@@ -453,7 +518,7 @@
             <div id="platformBildirim" class="feedback-msg" aria-live="polite"></div>
         </section>
 
-        <!-- Temel Özellikler & Hafiflik Simülatörü -->
+        <!-- Temel Özellikler & Hafiflik Profili -->
         <section id="ozellikler" class="card">
             <h2><span>🚀</span> Nova Özellikleri & Hafiflik Hedefi (&lt;1 GB)</h2>
             <div class="grid-2">
@@ -463,7 +528,7 @@
                 </div>
                 <div class="mini-card">
                     <h3>⚡ Android 10+ & 1 GB Altı Hedef</h3>
-                    <p>Düşük bellek ve depolama tüketimi hedefiyle kurgulanır; Android 10 dahil pek çok cihazda akıcı çalışmaya odaklanır. 📱💨</p>
+                    <p>Düşük bellek ve depolama tüketimi hedefiyle tasarlanır; Android 10 dahil pek çok cihazda akıcı çalışmaya odaklanır. 📱💨</p>
                 </div>
                 <div class="mini-card">
                     <h3>🎙️📹 Sesli / Görüntülü & Kısa İçerik</h3>
@@ -499,27 +564,27 @@
             <h2><span>💬</span> Mesajlaşma Deneyimi Yol Haritası (Hiç Gıdık Eksik Kalmasın!)</h2>
             <div class="grid-3">
                 <div class="mini-card">
-                    <h3>🗨️ Sohbet İçi Kullanışlılık</h3>
+                    <h3>🗨️ Sohbet & İletişim Zenginliği</h3>
                     <ul>
-                        <li>Mesaja kaydırarak/tıklayarak yanıt verme ve emoji tepkileri 😊👍</li>
-                        <li>Sohbet içinde mesaj arama ve önemli mesajları sabitleme 📌🔍</li>
-                        <li>Gönderilmemiş yazılarda otomatik <strong>Taslak</strong> göstergesi 📝✨</li>
+                        <li>Sabitlenmiş duyuru / sohbet sabitleme ve mesaj arama 🔍📌</li>
+                        <li>Mesaja yanıt verme, emoji tepkileri, mesaj düzenleme ve silme ✏️😊</li>
+                        <li>Sesli mesaj dinleme hızı (<strong>1x / 1.5x / 2x</strong>) ve <strong>Taslak</strong> göstergesi 🎧📝</li>
                     </ul>
                 </div>
                 <div class="mini-card">
-                    <h3>📡 Bağlantı & Medya Akıllılığı</h3>
+                    <h3>📡 Android 10+ & 1 GB Altı İnce Ayarlar</h3>
                     <ul>
-                        <li>Zayıf ağda metni önce gönderme ve görsel sıkıştırma 📶🗜️</li>
-                        <li><strong>Önbelleği Temizle</strong> ve Düşük/Standart/Yüksek medya kalitesi ayarları 🧹💾</li>
-                        <li>1 GB altı toplam boyut hedefini koruyan sade varlık yönetimi 🎯⚡</li>
+                        <li><strong>Sadece Wi-Fi'da indir</strong> ve büyük dosyaları sormadan indirme kuralı 📶💾</li>
+                        <li><strong>30 günden eski önbellek temizleme</strong> ve <strong>Önbelleği Temizle</strong> aracı 🧹⚡</li>
+                        <li><strong>Düşük Güç / Sade Görünüm Modu</strong> ile pil ve RAM tasarrufu 🔋💨</li>
                     </ul>
                 </div>
                 <div class="mini-card">
-                    <h3>🛡️ Gizlilik & İzin Kontrolü</h3>
+                    <h3>🛡️ Güvenlik, Hesap & Şeffaflık</h3>
                     <ul>
+                        <li><strong>Aktif Oturumlar / Cihaz Kontrolü</strong> ve çıkış yönetimi 🔑📱</li>
                         <li>Engellenenler listesi ve 8 saat / 1 hafta / süresiz sessize alma 🔕🚫</li>
-                        <li>Konum/bildirim izinlerini açılışta değil, özellik kullanılınca isteme 📍🔔</li>
-                        <li>KVKK ve Açık Rıza ilkelerine uyumlu şeffaf veri kontrolü 📋💙</li>
+                        <li>Özellik bazlı izin isteme ve <strong>KVKK & Şeffaflık Güncelleme Geçmişi</strong> 🛡️📋</li>
                     </ul>
                 </div>
             </div>
@@ -529,14 +594,21 @@
         <section id="surum-notlari" class="card">
             <h2><span>📌</span> Sürüm Notları ve Yenilikler (Changelog)</h2>
             <ul>
-                <li><span class="version-badge">v1.1 • 5 Aralık 2026</span> Yeşil butonlu doğrudan WhatsApp & E-posta mesaj gönderimi, hızlı şablon çipleri, "Çok Yakında!" mağaza kartları, yol haritası, SSS akordeonu ve hafiflik profil önizlemesi eklendi. 🚀💚</li>
-                <li><span class="version-badge">v1.0 • Kasım 2026</span> Nova resmi bilgilendirme vitrini, KVKK Aydınlatma Metni, Açık Rıza alanı, güvenlik/şifreleme uyarısı ve hesap silme bilgilendirmesi yayınlandı. 💙📋</li>
+                <li><span class="version-badge">v1.1 • 5 Aralık 2026</span> Yeşil butonlu doğrudan WhatsApp & E-posta gönderimi, hazır şablon çipleri, "Çok Yakında!" mağaza kartları ve hafiflik profil önizlemesi eklendi ayrıca Canlı mesaj önizleme baloncuğu, <code>Ctrl/Cmd + Enter</code> kısayolu, SSS canlı arama kutusu, sağ altta "Yukarı Çık" butonu ve genişletilmiş uygulama yol haritası eklendi. ✨💬</li>
+                <li><span class="version-badge">v1.0 • 6 Kasım 2026</span> Nova resmi bilgilendirme vitrini, KVKK Aydınlatma Metni, Açık Rıza alanı, güvenlik/şifreleme uyarısı ve hesap silme bilgilendirmesi yayınlandı. 💙📋</li>
             </ul>
         </section>
 
-        <!-- SSS Akordeonu -->
+        <!-- SSS Akordeonu + Arama -->
         <section id="sss" class="card">
             <h2><span>❓</span> Sıkça Sorulan Sorular (SSS)</h2>
+            <input
+                type="search"
+                id="sssArama"
+                class="search-input"
+                placeholder="🔍 Soru ara: örn. şifreleme, Android 10, 1 GB, silme, oturum..."
+                aria-label="Sıkça sorulan sorularda ara"
+            >
 
             <details class="faq-item">
                 <summary>🔐 Uçtan uca şifreleme var mı?</summary>
@@ -549,14 +621,20 @@
             </details>
 
             <details class="faq-item">
+                <summary>🧹 Önbellek temizleme ve medya indirme ayarları nasıl çalışacak?</summary>
+                <p>Sadece Wi-Fi'da indirme, büyük dosya kontrolü, sade görünüm modu ve 30 günden eski önbellek dosyalarını temizleme seçenekleriyle depolama ve RAM dengesi korunur. 📶🧹</p>
+            </details>
+
+            <details class="faq-item">
                 <summary>🗑️ Hesabımı ve verilerimi nasıl silebilirim?</summary>
                 <p>Uygulama içinden veya <strong>muratalp200812@gmail.com</strong> adresine "Hesabımı Sil" konulu e-posta göndererek talepte bulunabilirsin; verilerin en geç 30 gün içinde kalıcı olarak silinir. 🧹</p>
             </details>
 
             <details class="faq-item">
-                <summary>✅ Konum ve pazarlama bildirimleri zorunlu mu?</summary>
-                <p>Hayır! İsteğe bağlıdır; açık rıza vermezsen ilgili özellikler çalışmaz ama temel kullanım etkilenmez. 💙</p>
+                <summary>✅ Konum, bildirim ve açık rıza zorunlu mu?</summary>
+                <p>Hayır! İsteğe bağlıdır; açık rıza vermezsen ilgili özellikler çalışmaz ama temel kullanım etkilenmez. İzinler açılışta değil, ilgili özellik kullanılınca istenir. 💙</p>
             </details>
+            <div id="sssSonucNotu" class="feedback-msg" aria-live="polite"></div>
         </section>
 
         <hr class="separator">
@@ -607,7 +685,7 @@
 
         <!-- Güvenlik ve Giriş Yöntemleri -->
         <section id="guvenlik" class="card">
-            <h2><span>🔐</span> Güvenlik ve Giriş Yöntemleri</h2>
+            <h2><span>🔐</span> Güvenlik, Giriş ve Şeffaflık Geçmişi</h2>
             <p>
                 Nova'ya <strong>anonim giriş</strong>, <strong>Google</strong>, <strong>Facebook</strong>,
                 <strong>X (Twitter)</strong> ve <strong>GitHub</strong> ile giriş yapabilirsiniz. E-posta eşleşmesi
@@ -618,6 +696,9 @@
                 Mesajlarınız Google Firebase'in güvenli sunucularında saklanır, ancak üçüncü taraflarca erişilebilme ihtimali vardır.
                 Gelecek güncellemelerde bu özelliği eklemek için çalışıyoruz. 🔒🛠️
             </div>
+            <p style="margin-top:14px; margin-bottom:0;">
+                <strong>Şeffaflık Notu:</strong> Güvenlik ve KVKK metinlerindeki güncellemeler tarih ve sürüm notlarıyla kayıt altında tutulur. 📋✨
+            </p>
         </section>
 
         <!-- Hesap Silme -->
@@ -634,12 +715,12 @@
         <!-- Bize Ulaş -->
         <section id="iletisim" class="card">
             <h2><span>📬</span> Bize Ulaş! Yeşil Butonla WhatsApp & E-posta 💚✉️</h2>
-            <p>Hazır şablonlardan birini seç veya kendi mesajını yaz; yeşil butonla doğrudan gönder ya da kopyala! 👇💬</p>
+            <p>Hazır şablonlardan birini seç veya kendi mesajını yaz; yeşil butonla gönder ya da <code>Ctrl/Cmd + Enter</code> kısayolunu kullan! 👇💬</p>
 
             <div class="chip-row" aria-label="Hazır mesaj şablonları">
                 <button type="button" class="chip-btn" data-template="Selam Nova! Yeni bir önerim var: ">💡 Öneri göndermek istiyorum</button>
                 <button type="button" class="chip-btn" data-template="Selam Nova! Karşılaştığım bir hata/durum: ">🛠️ Hata bildirmek istiyorum</button>
-                <button type="button" class="chip-btn" data-template="Selam Nova! Android 10+ performans & hafiflik hakkında notum: ">📱 Android 10+ geri bildirimi</button>
+                <button type="button" class="chip-btn" data-template="Selam Nova! Android 10+ performans & 1 GB hafiflik notum: ">📱 Android 10+ geri bildirimi</button>
             </div>
 
             <label for="mesajMetni" style="display:block; margin-bottom:8px; font-weight:600;">
@@ -651,6 +732,17 @@
                 placeholder="Mesajını buraya yazabilirsin cano... 💙✨"
             ></textarea>
 
+            <div class="meta-bar">
+                <span id="karakterSayaci">0 karakter</span>
+                <span>Kısayol: Ctrl + Enter (veya Cmd + Enter) → WhatsApp 💚</span>
+            </div>
+
+            <div class="chat-preview-wrap">
+                <div class="chat-preview-label">💬 Canlı Mesaj Önizleme Baloncuğu</div>
+                <div id="canliBalon" class="chat-bubble">Merhaba Nova 👋
+Mesajını yazdığında burada tatlı bir sohbet balonu olarak görünecek! 💙✨</div>
+            </div>
+
             <div class="action-row">
                 <button type="button" id="whatsappGonderBtn" class="btn btn-green">
                     💚 WhatsApp'tan Gönder
@@ -660,6 +752,9 @@
                 </button>
                 <button type="button" id="mesajKopyalaBtn" class="btn btn-secondary">
                     📋 Mesajı Kopyala
+                </button>
+                <button type="button" id="mesajTemizleBtn" class="btn btn-secondary">
+                    🧹 Temizle
                 </button>
             </div>
 
@@ -677,6 +772,8 @@
         </footer>
     </div>
 
+    <button type="button" id="yukariCikBtn" class="top-btn" aria-label="Sayfa başına dön">⬆️ Yukarı Çık</button>
+
     <script>
         const WHATSAPP_NUMARA = '905309714814';
         const ILETISIM_EPOSTA = 'muratalp200812@gmail.com';
@@ -686,7 +783,26 @@
         const whatsappBtn = document.getElementById('whatsappGonderBtn');
         const mailBtn = document.getElementById('mailGonderBtn');
         const kopyalaBtn = document.getElementById('mesajKopyalaBtn');
+        const temizleBtn = document.getElementById('mesajTemizleBtn');
         const mesajDurum = document.getElementById('mesajDurum');
+        const karakterSayaci = document.getElementById('karakterSayaci');
+        const canliBalon = document.getElementById('canliBalon');
+
+        function balonVeSayaciGuncelle() {
+            const hamMetin = mesajInput ? mesajInput.value : '';
+            const kirpilmis = hamMetin.trim();
+
+            if (karakterSayaci) {
+                karakterSayaci.textContent = `${hamMetin.length} karakter`;
+            }
+            if (canliBalon) {
+                if (kirpilmis) {
+                    canliBalon.textContent = `Merhaba Nova 👋\n${hamMetin}`;
+                } else {
+                    canliBalon.textContent = 'Merhaba Nova 👋\nMesajını yazdığında burada tatlı bir sohbet balonu olarak görünecek! 💙✨';
+                }
+            }
+        }
 
         function mesajAlVeDogrula() {
             const icerik = (mesajInput ? mesajInput.value : '').trim();
@@ -701,46 +817,55 @@
             return icerik;
         }
 
+        function whatsappGonder() {
+            const icerik = mesajAlVeDogrula();
+            if (!icerik) return;
+            const tamMesaj = `Merhaba Nova 👋\n${icerik}`;
+            const waUrl = `https://wa.me/${WHATSAPP_NUMARA}?text=${encodeURIComponent(tamMesaj)}`;
+            window.open(waUrl, '_blank', 'noopener,noreferrer');
+            if (mesajDurum) {
+                mesajDurum.style.color = '#25D366';
+                mesajDurum.textContent = '✅ WhatsApp mesaj penceresi hazırlandı! 💚';
+            }
+        }
+
+        function mailGonder() {
+            const icerik = mesajAlVeDogrula();
+            if (!icerik) return;
+            const konu = encodeURIComponent('Nova Web — İletişim Mesajı 💙');
+            const govde = encodeURIComponent(icerik);
+            window.location.href = `mailto:${ILETISIM_EPOSTA}?subject=${konu}&body=${govde}`;
+            if (mesajDurum) {
+                mesajDurum.style.color = '#25D366';
+                mesajDurum.textContent = '✅ E-posta taslağı oluşturuldu! ✉️💚';
+            }
+        }
+
+        if (mesajInput) {
+            mesajInput.addEventListener('input', balonVeSayaciGuncelle);
+            mesajInput.addEventListener('keydown', (e) => {
+                if ((e.ctrlKey || e.metaKey) && e.key === 'Enter') {
+                    e.preventDefault();
+                    whatsappGonder();
+                }
+            });
+        }
+
         document.querySelectorAll('.chip-btn').forEach((chip) => {
             chip.addEventListener('click', () => {
                 if (!mesajInput) return;
-                const sablon = chip.getAttribute('data-template') || '';
-                mesajInput.value = sablon;
+                mesajInput.value = chip.getAttribute('data-template') || '';
+                balonVeSayaciGuncelle();
                 mesajInput.focus();
                 if (mesajDurum) {
                     mesajDurum.style.color = '#53BDEB';
-                    mesajDurum.textContent = '✨ Şablon eklendi, devamını yazıp yeşil butonla gönderebilirsin!';
+                    mesajDurum.textContent = '✨ Şablon eklendi; devamını yazıp yeşil butonla gönderebilirsin!';
                 }
             });
         });
 
-        if (whatsappBtn) {
-            whatsappBtn.addEventListener('click', () => {
-                const icerik = mesajAlVeDogrula();
-                if (!icerik) return;
-                const tamMesaj = `Merhaba Nova 👋\n${icerik}`;
-                const waUrl = `https://wa.me/${WHATSAPP_NUMARA}?text=${encodeURIComponent(tamMesaj)}`;
-                window.open(waUrl, '_blank', 'noopener,noreferrer');
-                if (mesajDurum) {
-                    mesajDurum.style.color = '#25D366';
-                    mesajDurum.textContent = '✅ WhatsApp mesaj penceresi hazırlandı! 💚';
-                }
-            });
-        }
-
-        if (mailBtn) {
-            mailBtn.addEventListener('click', () => {
-                const icerik = mesajAlVeDogrula();
-                if (!icerik) return;
-                const konu = encodeURIComponent('Nova Web — İletişim Mesajı 💙');
-                const govde = encodeURIComponent(icerik);
-                window.location.href = `mailto:${ILETISIM_EPOSTA}?subject=${konu}&body=${govde}`;
-                if (mesajDurum) {
-                    mesajDurum.style.color = '#25D366';
-                    mesajDurum.textContent = '✅ E-posta taslağı oluşturuldu! ✉️💚';
-                }
-            });
-        }
+        if (whatsappBtn) whatsappBtn.addEventListener('click', whatsappGonder);
+        if (mailBtn) mailBtn.addEventListener('click', mailGonder);
 
         if (kopyalaBtn) {
             kopyalaBtn.addEventListener('click', async () => {
@@ -757,6 +882,20 @@
                         mesajDurum.style.color = '#FFB74D';
                         mesajDurum.textContent = '⚠️ Panoya kopyalama izni engellendi; metni manuel kopyalayabilirsin.';
                     }
+                }
+            });
+        }
+
+        if (temizleBtn) {
+            temizleBtn.addEventListener('click', () => {
+                if (mesajInput) {
+                    mesajInput.value = '';
+                    balonVeSayaciGuncelle();
+                    mesajInput.focus();
+                }
+                if (mesajDurum) {
+                    mesajDurum.style.color = '#53BDEB';
+                    mesajDurum.textContent = '🧹 Kutu temizlendi.';
                 }
             });
         }
@@ -818,6 +957,36 @@
             performansiGuncelle();
         }
 
+        const sssArama = document.getElementById('sssArama');
+        const sssSonucNotu = document.getElementById('sssSonucNotu');
+        const sssOgeleri = document.querySelectorAll('#sss details.faq-item');
+
+        if (sssArama) {
+            sssArama.addEventListener('input', () => {
+                const aranan = sssArama.value.trim().toLocaleLowerCase('tr');
+                let eslesen = 0;
+
+                sssOgeleri.forEach((og) => {
+                    const icerik = og.textContent.toLocaleLowerCase('tr');
+                    const gorunsun = !aranan || icerik.includes(aranan);
+                    og.style.display = gorunsun ? '' : 'none';
+                    if (gorunsun) eslesen += 1;
+                });
+
+                if (sssSonucNotu) {
+                    if (!aranan) {
+                        sssSonucNotu.textContent = '';
+                    } else if (eslesen === 0) {
+                        sssSonucNotu.style.color = '#FFB74D';
+                        sssSonucNotu.textContent = '🔎 Bu kelimeyle eşleşen soru bulunamadı; aşağıdan doğrudan bize yazabilirsin! 💙';
+                    } else {
+                        sssSonucNotu.style.color = '#25D366';
+                        sssSonucNotu.textContent = `✅ ${eslesen} soru gösteriliyor.`;
+                    }
+                }
+            });
+        }
+
         const rizaCheckbox = document.getElementById('acikRizaOnay');
         const rizaDurum = document.getElementById('rizaDurum');
         if (rizaCheckbox && rizaDurum) {
@@ -829,6 +998,17 @@
                     rizaDurum.textContent = 'Durum: İsteğe bağlı (henüz işaretlenmedi) 💙';
                     rizaDurum.style.color = '#53BDEB';
                 }
+            });
+        }
+
+        const yukariCikBtn = document.getElementById('yukariCikBtn');
+        window.addEventListener('scroll', () => {
+            if (!yukariCikBtn) return;
+            yukariCikBtn.style.display = window.scrollY > 360 ? 'inline-flex' : 'none';
+        });
+        if (yukariCikBtn) {
+            yukariCikBtn.addEventListener('click', () => {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
             });
         }
     </script>
