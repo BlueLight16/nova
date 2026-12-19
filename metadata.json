@@ -1,0 +1,8 @@
+{
+  "name": "Nova",
+  "description": "Nova — Bağlantıda kalmanın en tatlı ve mavi yolu. Özellikler, Android 10+ & 1 GB hafiflik hesaplayıcısı, sürüm notları, yol haritası, KVKK/güvenlik merkezi, aranabilir SSS ve WhatsApp/e-posta iletişim aracı.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

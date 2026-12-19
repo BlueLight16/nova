@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Nova</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Keşfet</string>
+    <string name="nav_features">Özellikler</string>
+    <string name="nav_privacy">Gizlilik</string>
+    <string name="nav_contact">İletişim</string>
+
+    <!-- Hero & Home -->
+    <string name="hero_badge">Yeni Nesil İletişim • Android 10+ &lt;1 GB Hafiflik</string>
+    <string name="hero_title">Nova — Bağlantıda Kalmanın En Tatlı ve Mavi Yolu ✨</string>
+    <string name="hero_desc">Nova; mesajlaşma, sesli/görüntülü iletişim ve kısa içerik deneyimini bir araya getiren, düşük RAM/depolama tüketimi ve hızlı tepki süresi hedefleyen yeni nesil iletişim platformudur.</string>
+    <string name="hero_highlight">Tek farkı daha mavi, daha hafif ve daha tatlı olması! 💙🚀</string>
+    <string name="hero_cta_message">Hemen Mesaj Gönder</string>
+    <string name="hero_cta_platforms">Platformları Gör</string>
+    <string name="hero_cta_share">Arkadaşına Paylaş</string>
+    <string name="hero_micro_note">* Veri ücretleri ve medya/önbellek tercihleri cihaz ve operatör koşullarına göre uygulanabilir.</string>
+    <string name="share_status_copied">Bağlantı kopyalandı: %1$s — Arkadaşına gönül rahatlığıyla atabilirsin! 💙</string>
+    <string name="share_chooser_title">Nova\'yı Paylaş</string>
+
+    <!-- Focus / Why Nova -->
+    <string name="why_nova_title">Neden Nova? Sade, Akıcı ve Samimi İletişim</string>
+    <string name="why_nova_calls_title">Sesli ve Görüntülü Aramalarla Bağda Kal</string>
+    <string name="why_nova_calls_desc">WebRTC tabanlı görüşmeler, gruplarla sohbet ve sesli mesajlarla sevdiklerinle kopmadan iletişimde kal; ister mobilde ister büyük ekranda rahatça bağlan.</string>
+    <string name="why_nova_light_title">Hızlı, Senkronize ve Hafif (&lt;1 GB Hedef)</string>
+    <string name="why_nova_light_desc">Android 10 ve üzeri cihazlarda akıcılık odaklı yapı, sade arayüz ve 1 GB altı hafiflik hedefiyle ağır uygulamaların hantallığı olmadan çalışmaya odaklanır.</string>
+
+    <!-- News -->
+    <string name="news_section_title">Son Haberler &amp; Sürüm Notları</string>
+    <string name="version_badge">v1.1 Güncel Sürüm</string>
+    <string name="version_summary">Tüm son vitrin ve yol haritası iyileştirmeleri v1.1 çatısı altında birleştirilmiştir.</string>
+
+    <!-- Platforms -->
+    <string name="platforms_title">İndir ve Keşfet (Platform Durumu)</string>
+    <string name="platforms_subtitle">Kartlara dokunarak platform durumunu kontrol edebilirsin — sürümler çok yakında geliyor!</string>
+    <string name="platform_soon_tag">Çok Yakında!</string>
+    <string name="platform_status_msg">%1$s için sürüm ÇOK YAKINDA! Yeni güncellemeler için takipte kal 💙✨</string>
+
+    <!-- Features & Calculator -->
+    <string name="features_title">Nova Özellikleri &amp; Hafiflik Profili</string>
+    <string name="calc_title">Hafiflik &amp; Akıcılık Profil Hesaplayıcı</string>
+    <string name="calc_subtitle">Cihaz ve medya tercihini seçerek Nova\'nın hafiflik yaklaşımını inceleyebilirsin:</string>
+    <string name="calc_android_label">Android Sürümü</string>
+    <string name="calc_media_label">Medya Kalitesi</string>
+    <string name="calc_storage_header">Tahmini önbellek/paket hedefi</string>
+    <string name="roadmap_title">Mesajlaşma Deneyimi Yol Haritası</string>
+    <string name="roadmap_subtitle">Hiç gıdık eksik kalmasın! Kategori seçerek planları incele.</string>
+
+    <!-- Privacy, KVKK & FAQ -->
+    <string name="kvkk_title">KVKK Aydınlatma Metni</string>
+    <string name="kvkk_controller_label">Veri Sorumlusu:</string>
+    <string name="kvkk_controller_value">Nova (Murat Alp Yıldırım)</string>
+    <string name="kvkk_intro">6698 sayılı Kişisel Verilerin Korunması Kanunu ("KVKK") uyarınca, kişisel verileriniz aşağıda açıklanan kapsamda işlenmektedir:</string>
+    <string name="kvkk_rights_prefix">KVKK\'nın 11. maddesi kapsamındaki haklarınızı kullanmak için başvurabilirsiniz:</string>
+    <string name="kvkk_read_confirm">Okudum ve anladım. (Bu bir onay değil, bilgilendirme geri bildirimidir.)</string>
+
+    <string name="consent_title">Açık Rıza Metni (Gerekli Durumlar İçin)</string>
+    <string name="consent_intro">Aşağıdaki veri işleme faaliyetleri için açık rızanıza ihtiyaç duyulmaktadır:</string>
+    <string name="consent_note">Not: Bu faaliyetler için rıza vermek zorunlu değildir; rıza vermemeniz durumunda ilgili özellikler çalışmayacaktır.</string>
+    <string name="consent_checkbox_label">Yukarıdaki amaçlar için açık rıza veriyorum. (İsteğe bağlıdır, dilediğiniz zaman geri çekebilirsiniz.)</string>
+    <string name="consent_status_on">Durum: Açık rıza seçildi (isteğe bağlı tercih) ✅</string>
+    <string name="consent_status_off">Durum: İsteğe bağlı (henüz işaretlenmedi) 💙</string>
+
+    <string name="security_title">Güvenlik, Giriş ve Şeffaflık Geçmişi</string>
+    <string name="security_intro">Nova\'ya anonim giriş, Google, Facebook, X (Twitter) ve GitHub ile giriş yapabilirsiniz. E-posta eşleşmesi durumunda hesaplarınız otomatik olarak bağlanır.</string>
+    <string name="security_warning_title">Önemli Güvenlik Uyarısı</string>
+    <string name="security_warning_body">Nova\'da şu an için uçtan uca şifreleme bulunmamaktadır. Mesajlarınız Google Firebase\'in güvenli sunucularında saklanır, ancak üçüncü taraflarca erişilebilme ihtimali vardır. Gelecek güncellemelerde bu özelliği eklemek için çalışıyoruz.</string>
+    <string name="security_transparency_note">Şeffaflık Notu: Güvenlik ve KVKK metinlerindeki güncellemeler tarih ve sürüm notlarıyla kayıt altında tutulur.</string>
+
+    <string name="delete_title">Hesap Silme</string>
+    <string name="delete_body">Hesabınızı silmek için uygulama içinden veya muratalp200812@gmail.com adresine "Hesabımı Sil" konulu e-posta göndererek talepte bulunabilirsiniz. Talebiniz üzerine tüm verileriniz (mesajlar, medya, profil) en geç 30 gün içinde kalıcı olarak silinir.</string>
+    <string name="delete_cta">\"Hesabımı Sil\" E-postası Hazırla</string>
+
+    <string name="faq_title">Sıkça Sorulan Sorular (SSS)</string>
+    <string name="faq_search_hint">Soru ara: örn. şifreleme, Android 10, 1 GB, silme...</string>
+    <string name="faq_no_results">Bu kelimeyle eşleşen soru bulunamadı; İletişim sekmesinden doğrudan bize yazabilirsin! 💙</string>
+    <string name="faq_results_count">%1$d soru gösteriliyor.</string>
+
+    <!-- Contact -->
+    <string name="contact_title">Bize Ulaş! Yeşil Butonla WhatsApp &amp; E-posta</string>
+    <string name="contact_subtitle">Hazır şablonlardan birini seç veya kendi mesajını yaz; yeşil butonla hemen gönder!</string>
+    <string name="contact_input_label">Mesajın</string>
+    <string name="contact_input_placeholder">Mesajını buraya yazabilirsin cano... 💙✨</string>
+    <string name="contact_char_count">%1$d karakter</string>
+    <string name="contact_preview_label">Canlı Mesaj Önizleme Baloncuğu</string>
+    <string name="contact_preview_empty">Merhaba Nova 👋\nMesajını yazdığında burada tatlı bir sohbet balonu olarak görünecek! 💙✨</string>
+    <string name="contact_send_whatsapp">WhatsApp\'tan Gönder</string>
+    <string name="contact_send_email">E-posta ile Gönder</string>
+    <string name="contact_copy">Mesajı Kopyala</string>
+    <string name="contact_clear">Temizle</string>
+    <string name="contact_empty_warning">Önce kutuya göndermek istediğin mesajı yazmalısın cano!</string>
+    <string name="contact_template_added">Şablon eklendi; devamını yazıp yeşil butonla gönderebilirsin! ✨</string>
+    <string name="contact_wa_prepared">WhatsApp mesaj penceresi hazırlandı! 💚</string>
+    <string name="contact_wa_missing">WhatsApp uygulaması bulunamadı; tarayıcı veya mesaj kopyalama kullanabilirsin.</string>
+    <string name="contact_email_prepared">E-posta taslağı oluşturuldu! ✉️💚</string>
+    <string name="contact_email_missing">Bu cihazda e-posta uygulaması bulunamadı.</string>
+    <string name="contact_copied">Mesaj panoya kopyalandı! ✨</string>
+    <string name="contact_cleared">Kutu temizlendi.</string>
+    <string name="contact_direct_title">Doğrudan İletişim Kanalları</string>
+    <string name="contact_direct_email_label">Doğrudan E-posta</string>
+    <string name="contact_direct_phone_label">Doğrudan Telefon / WhatsApp</string>
+    <string name="contact_thanks">Nova\'yı tercih ettiğin ve bizimle olduğun için teşekkürler! 💙🌟</string>
+
+    <!-- Footer & Common -->
+    <string name="footer_copyright">© 2026 Nova — Tüm Hakları Saklıdır. 💙 • Google Play, Google Cloud ve 6698 sayılı KVKK gereksinimlerine uygun bilgilendirme uygulaması.</string>
+    <string name="footer_locale">Dil / Bölge: Türkçe (TR)</string>
+    <string name="scroll_top">Yukarı Çık</string>
+    <string name="cd_nova_logo">Nova logosu</string>
+    <string name="cd_clear_search">Aramayı temizle</string>
+    <string name="cd_expand_faq">Soruyu genişlet veya daralt</string>
+</resources>
